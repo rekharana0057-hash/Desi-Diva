@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Desi Diva</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-container {
+            display: flex;
+            gap: 50px;
+            margin-top: 40px;
+        }
+        .contact-info-col {
+            flex: 1;
+            background: var(--beige);
+            padding: 40px;
+            border-radius: 12px;
+        }
+        .contact-form-col {
+            flex: 2;
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .info-icon {
+            font-size: 1.5rem;
+            color: var(--blush-pink-dark);
+        }
+        .info-text h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+        }
+        .info-text p {
+            color: var(--text-light);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        .form-control:focus {
+            outline: none;
+            border-color: var(--blush-pink-dark);
+            box-shadow: 0 0 0 2px rgba(232, 196, 184, 0.3);
+        }
+        textarea.form-control {
+            resize: vertical;
+            min-height: 150px;
+        }
+        @media (max-width: 768px) {
+            .contact-container {
+                flex-direction: column-reverse;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-spa"></i> Desi <span>Diva</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="cart-count" id="wishlist-count" style="display: none;">0</span>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cart-count" style="display: none;">0</span>
+                </a>
+                <i class="fas fa-bars mobile-menu-btn"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <h1 class="section-title">Get in Touch</h1>
+            <p style="color: var(--text-light); font-size: 1.1rem; max-width: 600px; margin-bottom: 40px;">We'd love to hear from you. Whether you have a question about our collections, sizing, or just want to say hello!</p>
+            
+            <div class="contact-container">
+                <div class="contact-info-col">
+                    <h2 style="margin-bottom: 30px;">Contact Information</h2>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt info-icon"></i>
+                        <div class="info-text">
+                            <h4>Our Store</h4>
+                            <p>123 Fashion Street, Colaba<br>Mumbai, Maharashtra 400001<br>India</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt info-icon"></i>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210<br>Mon-Sat (10AM - 7PM)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope info-icon"></i>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>hello@desidiva.com<br>support@desidiva.com</p>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 40px;">
+                        <h4 style="margin-bottom: 15px;">Follow Us</h4>
+                        <div style="display: flex; gap: 15px;">
+                            <a href="#" style="width: 40px; height: 40px; border-radius: 50%; background: var(--white); display: flex; justify-content: center; align-items: center; color: var(--text-dark); transition: var(--transition);"><i class="fab fa-instagram"></i></a>
+                            <a href="#" style="width: 40px; height: 40px; border-radius: 50%; background: var(--white); display: flex; justify-content: center; align-items: center; color: var(--text-dark); transition: var(--transition);"><i class="fab fa-pinterest"></i></a>
+                            <a href="#" style="width: 40px; height: 40px; border-radius: 50%; background: var(--white); display: flex; justify-content: center; align-items: center; color: var(--text-dark); transition: var(--transition);"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-col">
+                    <form id="contact-form">
+                        <div style="display: flex; gap: 20px;">
+                            <div class="form-group" style="flex: 1;">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" class="form-control" required>
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="padding: 12px 35px;">Send Message</button>
+                    </form>
+                    <div id="form-success" style="display: none; margin-top: 20px; padding: 15px; background-color: var(--mint-green); color: var(--text-dark); border-radius: 8px;">
+                        <i class="fas fa-check-circle" style="margin-right: 10px;"></i> Thank you! Your message has been sent successfully.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Desi Diva. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            e.target.style.display = 'none';
+            document.getElementById('form-success').style.display = 'block';
+        });
+    </script>
+</body>
+</html>

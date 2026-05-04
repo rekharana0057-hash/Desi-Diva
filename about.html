@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Desi Diva</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-hero {
+            background-color: var(--beige);
+            padding: 100px 0;
+            text-align: center;
+        }
+        .about-content {
+            display: flex;
+            gap: 60px;
+            margin-top: 60px;
+            align-items: center;
+        }
+        .about-text {
+            flex: 1;
+        }
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--blush-pink-dark);
+        }
+        .about-text p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .about-image {
+            flex: 1;
+            position: relative;
+        }
+        .about-image img {
+            border-radius: 12px;
+            box-shadow: var(--shadow-md);
+        }
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 100%;
+            height: 100%;
+            border: 2px solid var(--blush-pink-dark);
+            border-radius: 12px;
+            z-index: -1;
+        }
+        .values-section {
+            background-color: var(--white);
+            padding: 80px 0;
+        }
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        .value-card {
+            text-align: center;
+            padding: 30px;
+            background: var(--beige);
+            border-radius: 12px;
+            transition: var(--transition);
+        }
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-sm);
+        }
+        .value-icon {
+            font-size: 2.5rem;
+            color: var(--blush-pink-dark);
+            margin-bottom: 20px;
+        }
+        .value-card h3 {
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-spa"></i> Desi <span>Diva</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-icons">
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="cart-count" id="wishlist-count" style="display: none;">0</span>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cart-count" style="display: none;">0</span>
+                </a>
+                <i class="fas fa-bars mobile-menu-btn"></i>
+            </div>
+        </div>
+    </header>
+
+    <section class="about-hero">
+        <div class="container">
+            <h1 style="font-size: 3.5rem; margin-bottom: 20px;">Our Story</h1>
+            <p style="font-size: 1.2rem; color: var(--text-light); max-width: 600px; margin: 0 auto;">Empowering the modern Indian woman to express her unique identity through fashion.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="assets/images/product-6.jpeg" alt="Desi Diva Story">
+                </div>
+                <div class="about-text">
+                    <h2>Where Tradition Meets Modernity</h2>
+                    <p>Desi Diva was born from a simple idea: that fashion should be a reflection of the multifaceted, modern Indian woman. We understand that our lives seamlessly blend cultural roots with global aspirations, and our wardrobes should do the same.</p>
+                    <p>We curate collections that range from the deeply traditional to the boldy contemporary. Whether it's a beautifully embroidered kurti for a family gathering or the perfect pair of high-waist jeans for a day out, we are here to ensure you feel confident, stylish, and comfortable.</p>
+                    <p>Our commitment is to quality, aesthetic, and you.</p>
+                    <a href="shop.html" class="btn btn-primary" style="margin-top: 15px;">Discover Our Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values-section">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Our Values</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <i class="fas fa-gem value-icon"></i>
+                    <h3>Premium Quality</h3>
+                    <p style="color: var(--text-light);">We source only the finest materials to ensure every piece feels luxurious and lasts long.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-seedling value-icon"></i>
+                    <h3>Sustainable Approach</h3>
+                    <p style="color: var(--text-light);">We are committed to ethical practices and moving towards sustainable fashion.</p>
+                </div>
+                <div class="value-card">
+                    <i class="fas fa-palette value-icon"></i>
+                    <h3>Aesthetic Design</h3>
+                    <p style="color: var(--text-light);">Every design is thoughtfully curated to provide a minimalist, elegant, and Pinterest-worthy look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Desi Diva. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desi Diva | Modern Women's Fashion</title>
+    <meta name="description" content="Desi Diva - A modern, stylish e-commerce website blending traditional elegance with contemporary trends for women.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-spa"></i> Desi <span>Diva</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="shop.html?category=Ethnic Wear">Ethnic Wear</a>
+                <a href="shop.html?category=Western & Fusion">Western</a>
+                <a href="shop.html?category=Dresses">Dresses</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            
+            <div class="nav-icons">
+                <a href="shop.html"><i class="fas fa-search"></i></a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-heart"></i>
+                    <span class="cart-count" id="wishlist-count" style="display: none;">0</span>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cart-count" style="display: none;">0</span>
+                </a>
+                <i class="fas fa-bars mobile-menu-btn"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">New Collection 2026</span>
+                <h1>Embrace Your Inner Diva</h1>
+                <p>Discover our curated collection of modern ethnic and western wear. Designed for the confident, stylish Indian woman who loves blending tradition with contemporary trends.</p>
+                <a href="shop.html" class="btn btn-primary">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section-padding" style="background: var(--white);">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Shop by Category</h2>
+            </div>
+            <div class="products-grid" style="margin-top: 40px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                
+                <div class="product-card" style="text-align: center; border-radius: 12px; overflow: hidden; position: relative;">
+                    <div style="padding-top: 100%; position: relative;">
+                        <img src="assets/images/product-1.jpeg" alt="Ethnic Wear" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                            <h3 style="color: white; font-size: 2rem; margin-bottom: 15px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">Ethnic Wear</h3>
+                            <a href="shop.html?category=Ethnic Wear" class="btn btn-primary" style="background: white; color: var(--text-dark);">Explore</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" style="text-align: center; border-radius: 12px; overflow: hidden; position: relative;">
+                    <div style="padding-top: 100%; position: relative;">
+                        <img src="assets/images/product-2.jpeg" alt="Western & Fusion" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                            <h3 style="color: white; font-size: 2rem; margin-bottom: 15px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">Western & Fusion</h3>
+                            <a href="shop.html?category=Western & Fusion" class="btn btn-primary" style="background: white; color: var(--text-dark);">Explore</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" style="text-align: center; border-radius: 12px; overflow: hidden; position: relative;">
+                    <div style="padding-top: 100%; position: relative;">
+                        <img src="assets/images/product-4.jpeg" alt="Dresses" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        <div style="position: absolute; inset: 0; background: rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center; flex-direction: column;">
+                            <h3 style="color: white; font-size: 2rem; margin-bottom: 15px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">Dresses</h3>
+                            <a href="shop.html?category=Dresses" class="btn btn-primary" style="background: white; color: var(--text-dark);">Explore</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Collection -->
+    <section class="section-padding" style="background: var(--beige);">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Trending Now</h2>
+            </div>
+            <div class="products-grid" id="trending-products">
+                <!-- Injected via JS -->
+            </div>
+            <div class="text-center" style="margin-top: 40px;">
+                <a href="shop.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand">
+                    <a href="index.html" class="logo" style="margin-bottom: 15px;">
+                        <i class="fas fa-spa"></i> Desi <span>Diva</span>
+                    </a>
+                    <p>Blending traditional elegance with contemporary trends for the modern, confident Indian woman.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="shop.html">Shop All</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="shop.html?category=Ethnic Wear">Ethnic Wear</a></li>
+                        <li><a href="shop.html?category=Western & Fusion">Western & Fusion</a></li>
+                        <li><a href="shop.html?category=Dresses">Dresses</a></li>
+                        <li><a href="shop.html?category=New Arrivals">New Arrivals</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> hello@desidiva.com</li>
+                        <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Desi Diva. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="data/products.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Render 4 trending products
+        document.addEventListener('DOMContentLoaded', () => {
+            const trendingContainer = document.getElementById('trending-products');
+            if (trendingContainer && window.productsData) {
+                // Pick some random products for trending
+                const trending = [window.productsData[0], window.productsData[3], window.productsData[7], window.productsData[8]];
+                trendingContainer.innerHTML = trending.map(p => createProductCard(p)).join('');
+            }
+        });
+    </script>
+</body>
+</html>
